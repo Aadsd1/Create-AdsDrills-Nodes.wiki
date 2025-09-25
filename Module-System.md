@@ -1,4 +1,4 @@
-# Module System & Priority
+# Processing Modules & Priority
 Modules alter the drill's performance or add automation.  
 Mined items pass through a chain of 'Processing Modules' in a specific order.  
 
@@ -18,6 +18,15 @@ Use a Wrench on a processing module (Furnace, Crusher, Filter, etc.) to cycle it
 
 ### System & Compactor Modules: 
 
-<img width="731" height="512" alt="image" src="https://github.com/user-attachments/assets/f93a7795-c954-4e23-829e-c1686bcf1cc4" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/f93a7795-c954-4e23-829e-c1686bcf1cc4" />
 
 Modules like the Coolant and Kinetic Dynamo affect the core directly each tick, while the Compactor acts after all other processing, so they do not have a set priority.
+
+# Module Upgrade
+
+<img width="400" height="150" alt="image" src="https://github.com/user-attachments/assets/a2b78b03-8717-4300-bf72-af45575ae89a" />  
+
+<img width="600" height="400" alt="스크린샷 2025-09-25 131756" src="https://github.com/user-attachments/assets/16f2fbb9-23dd-4b04-91ed-5e2bc2aa8761" />
+
+You can make Modules by upgrading Frame Module with Upgrade cards.  
+And remove upgrade with Upgrade Remover.
