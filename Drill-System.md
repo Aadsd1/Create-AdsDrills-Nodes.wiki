@@ -22,26 +22,37 @@ A valid drill structure consists of one 'Drill Core', one 'Drill Head', and mult
 
 1. Power Input: Rotational force from Create must be supplied to the 'back' of the Drill Core (the face with normal shaft).
 
+
 <img width="292" height="285" alt="스크린샷 2025-09-25 123634" src="https://github.com/user-attachments/assets/414c5ccf-6390-4c01-82ab-a16a978570c3" />
 
 2. Head Attachment: The Drill Head must be placed on the 'front' of the Drill Core (with bigger shaft). The head's orientation must also face away from the core.
+
 
 <img width="205" height="262" alt="스크린샷 2025-09-25 123655" src="https://github.com/user-attachments/assets/d36d717c-3864-441a-b393-6f523d29cfb6" />
 
 3. Module Connection: Modules can be attached to the 'sides' of the Drill Core (the four faces that are not the front or back), either directly or by 
 chaining them off of other modules.
 
+
 Common reasons for an invalid structure include:
+
+<img width="300" height="300" alt="스크린샷 2025-09-25 121251" src="https://github.com/user-attachments/assets/c94bb1bf-7f07-4d68-be8c-7cf0282271fb" />  
+
 - Duplicate Processing Module: Only one of each type of processing module (e.g., Furnace, Crusher) can be installed.
-<img width="300" height="300" alt="스크린샷 2025-09-25 121251" src="https://github.com/user-attachments/assets/c94bb1bf-7f07-4d68-be8c-7cf0282271fb" />
+
+
+<img width="300" height="300" alt="스크린샷 2025-09-25 121424" src="https://github.com/user-attachments/assets/88537b5a-e948-4211-a029-d29c773b07c8" />
+<img width="300" height="300" alt="스크린샷 2025-09-25 121533" src="https://github.com/user-attachments/assets/14b532dc-8f1a-4a8b-8eec-b903191e6e4d" />  
 
 - Module Limit Exceeded: The core's tier determines the maximum number of modules. (Config: brassDrillMaxModules, etc.)
-<img width="300" height="300" alt="스크린샷 2025-09-25 121424" src="https://github.com/user-attachments/assets/88537b5a-e948-4211-a029-d29c773b07c8" />
-<img width="300" height="300" alt="스크린샷 2025-09-25 121533" src="https://github.com/user-attachments/assets/14b532dc-8f1a-4a8b-8eec-b903191e6e4d" />
+
+
+<img width="400" height="300" alt="스크린샷 2025-09-25 121303" src="https://github.com/user-attachments/assets/8b5cf093-4efa-4568-b573-d29053b4ae5c" />  
 
 - Loop Detected: Modules are connected in a way that forms a closed loop.
-<img width="400" height="300" alt="스크린샷 2025-09-25 121303" src="https://github.com/user-attachments/assets/8b5cf093-4efa-4568-b573-d29053b4ae5c" />
 
+
+<img width="474" height="423" alt="image" src="https://github.com/user-attachments/assets/272d6b7e-4e3b-4f05-abfa-44ef40eb68d8" />  
 
 - Multiple Cores: A single drill assembly can only have one Drill Core.
 
@@ -57,4 +68,8 @@ Efficiency Ranges (Default Config):
 - Normal (0 - 39.9%): Operates at 100% efficiency.
 - Optimal Boost (40% - 89.9%): Efficiency gradually increases up to a maximum of 2x.
 - Overloading (90% - 99.9%%): Efficiency begins to drop off sharply.
-- Overheated (100%): The drill shuts down immediately. It will not restart until the heat drops below 30%.
+- Overheated (100%): The drill shuts down immediately. It will not restart until the heat drops below 30%.  
+
+![i-ea-c-ie-eii-clipchampe-i-i-gif](https://github.com/user-attachments/assets/74be5b34-e05d-43c6-8fff-0b92a2e0db5f)
+
+
