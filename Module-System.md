@@ -2,6 +2,8 @@
 Modules alter the drill's performance or add automation.  
 Mined items pass through a chain of 'Processing Modules' in a specific order.  
 
+<img width="441" height="122" alt="image" src="https://github.com/user-attachments/assets/ee9bae7a-40e1-4a99-8af0-206b7f7741cc" />
+
 ### Processing Order: 
 
 <img width="500" height="375" alt="스크린샷 2025-09-25 125210" src="https://github.com/user-attachments/assets/595231b1-c617-46c5-babc-407c811d209e" />
