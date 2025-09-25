@@ -1,5 +1,3 @@
-Welcome to the Create-AdsDrills-Nodes wiki!
-
 # Introduction to Advanced Drilling  
 AdsDrill adds a modular, multi-block drilling system based on the Create mod.  
 This guide will help you build, optimize, and unleash the full potential of your drills.  
