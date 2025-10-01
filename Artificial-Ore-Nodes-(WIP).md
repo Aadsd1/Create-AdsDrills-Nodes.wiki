@@ -2,7 +2,27 @@
 
 Artificial Nodes, crafted in a Node Frame, can possess unique 'Quirks' that grant special effects, altering how they are mined or how they interact with the environment.
 
-# Known Quirks:
+# Advanced Node Crafting
+
+The final properties of an Artificial Node are determined by the combination of 'Unfinished Node Data', a 'Stabilizer Core', and 'Catalysts'.  
+
+Ore Composition & Yield:  
+- Yield: The final max yield is the sum of all input 'Node Data' yields, multiplied by a factor from the 'Stabilizer Core' (Brass: 0.8x, Steel: 1.0x, Netherite: 1.25x).  
+- Composition: The final ore ratios are a weighted average based on the composition and yield of all input 'Node Data'.  
+
+Base Stats (Hardness, Richness, Regeneration):  
+- These are determined randomly within a range set by the 'Stabilizer Core' tier and are not affected by the input data. Higher tier cores result in better average stats.  
+
+Fluid Content:  
+- The fluid with the highest total capacity among all input 'Node Data' will be chosen as the final fluid.  
+
+Quirks:  
+- Catalyst: Greatly increases the probability of a specific, related Quirk appearing.
+- Stabilizer Core: Determines the number and tier (Common/Rare/Epic) of Quirks that can be generated.
+
+Summary: Use Data to design your ore blend, a Core to set the overall power level, and Catalysts to target specific Quirks.
+
+# Known Quirks
 
 [Common]
 - Aquifer:Reduces node Hardness while the internal fluid level is between %s and %s of its capacity. (Default Level: 60~70%)
