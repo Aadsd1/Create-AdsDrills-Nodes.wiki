@@ -1,4 +1,4 @@
-# Mining Logic Explained
+
 Mining occurs whenever the drill's 'Mining Power' overcomes a node's 'Mining Resistance'. This is called a 'Mining Cycle'.
 - For rotary heads, this is the drill's final speed (RPM) divided by a config value (`rotarySpeedDivisor`: 16). Laser Heads have a fixed power (`laserMiningAmount`: 20).  
 
