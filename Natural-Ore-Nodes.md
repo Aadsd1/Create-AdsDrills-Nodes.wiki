@@ -1,0 +1,33 @@
+
+**Natural Ore Nodes** are indestructible ore deposits found deep underground. They can only be harvested by the AdsDrill system.
+
+<img width="379" height="127" alt="image" src="https://github.com/user-attachments/assets/30196bf5-21c9-4987-a0b3-57846ba45762" />
+
+Exploration: As these nodes do not generate exposed to air, a 'Node Locator' is required to find them.
+
+<img width="400" height="300" alt="2025-10-01_15 22 30" src="https://github.com/user-attachments/assets/7672c50d-f03f-4a5b-bf3a-a4a5d11bed1b" />
+
+<img width="400" height="300" alt="2025-10-01_15 27 45" src="https://github.com/user-attachments/assets/62d20d33-1d2d-4fc5-bcd0-246740c5991d" />
+
+Composition: A node's ore content is influenced by the biome and dimension it spawns in. These rules can be configured in `dimension_profiles`
+
+<img width="500" height="400" alt="스크린샷 2025-10-01 152247" src="https://github.com/user-attachments/assets/7e183fde-431e-4fa9-a786-3ab728d1c815" />  
+  
+
+<img width="500" height="400" alt="스크린샷 2025-10-01 152300" src="https://github.com/user-attachments/assets/5c2b7b0e-faf8-4a49-a243-2efa3b62b5f8" />
+(SHIFT pressed)
+
+Information: Wearing **Engineer's Goggles** and looking at a node will display its detailed statistics, including yield, hardness, richness, regeneration, and fluid content.
+
+<img width="425" height="348" alt="image" src="https://github.com/user-attachments/assets/f300a4dd-9852-4445-8218-1c96276273c2" />
+
+<img width="425" height="348" alt="image" src="https://github.com/user-attachments/assets/be1ef3b0-71cb-40cc-b0ce-a8d42e96d325" />
+
+<img width="425" height="348" alt="2025-07-28_23 59 14" src="https://github.com/user-attachments/assets/da762f43-b9d1-4072-bc82-1210fe18308a" />  
+    
+
+Utilization: You can either mine resources directly or use a 'Laser Drill Head' in Decomposition mode to break the node down into 'Unfinished Node Data' for crafting artificial nodes.
+
+<img width="550" height="460" alt="image" src="https://github.com/user-attachments/assets/030d2c42-1333-441a-a85c-2738db80e75b" />
+
+Removal: The 'Ore Node Neutralizer' can be used to permanently destroy a natural ore node. This item will not work on artificial nodes.
