@@ -1,4 +1,6 @@
 
+# Natural Ore Nodes
+
 **Natural Ore Nodes** are indestructible ore deposits found deep underground. They can only be harvested by the AdsDrill system.
 
 <img width="379" height="127" alt="image" src="https://github.com/user-attachments/assets/30196bf5-21c9-4987-a0b3-57846ba45762" />
@@ -31,3 +33,20 @@ Utilization: You can either mine resources directly or use a 'Laser Drill Head' 
 <img width="550" height="460" alt="image" src="https://github.com/user-attachments/assets/030d2c42-1333-441a-a85c-2738db80e75b" />
 
 Removal: The 'Ore Node Neutralizer' can be used to permanently destroy a natural ore node. This item will not work on artificial nodes.
+
+# Understanding Node Stats
+
+Quirks can modify these base stats. The goggle tooltip will show the final 'effective' values in the modifier section.  
+When sneaking, the goggle tooltip shows the base `(H, R, G)` values for quick reference, without these formulas applied.
+
+The formulas are as follows:  
+
+- Hardness (H): Acts as a divisor for mining power. Higher hardness means slower mining.
+- Effective Hardness = `Base H * Quirk Multipliers`
+
+- Richness (R): Increases the chance of getting extra drops per mining cycle and significantly boosts regeneration speed.
+
+- Regeneration (G): The base rate at which the node's Yield replenishes per second (Yield/s).
+- Effective G (Yield/s) = `(Base G * 20 * Quirk Bonuses) * (0.8 + (Richness * 0.8))`
+
+
